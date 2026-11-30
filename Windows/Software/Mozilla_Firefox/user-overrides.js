@@ -245,6 +245,16 @@ user_pref("browser.uidensity", 1);
 // Disable "Move Section to Mini Window" right-click context
 user_pref("browser.mini-window.enabled", false);
 
+// Disable background timer throttling
+user_pref("dom.suspend_inactive.enabled", false);
+
+// Disable background CPU deprioritization
+user_pref("threads.lower_mainthread_priority_in_background.enabled", false);
+
+// Disable lazy tab restoration
+user_pref("browser.sessionstore.restore_on_demand", false);
+user_pref("browser.sessionstore.restore_tabs_lazily", false);
+
 // Custom UI
 user_pref(
   "browser.uiCustomization.state",
