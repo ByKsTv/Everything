@@ -188,6 +188,9 @@
     }
   ],
   "settings": {
+    "firstRun": false,
+    "welcomeShown": true,
+    "googleVerificationWarningShown": true,
     "skipBulkUpdateConfirmation": true,
     "verifySigningCertHashes": false,
     "updateInterval": 1440,
