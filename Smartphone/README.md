@@ -95,7 +95,7 @@
 1. In **Settings → Updates**, enable **Skip update/install confirmation dialog**.
 1. Download and Import [Obtainium.json](Obtainium.json)
 1. Select and remove every app you don't want to install.
-1. Add GitHub access token on `Settings -> Source-specific`.
+1. Add [GitHub access token](https://github.com/settings/tokens) on `Settings -> Source-specific`.
 
 > **Automatic updates:** Install or update apps through Obtainium so it can manage them.
 
