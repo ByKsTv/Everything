@@ -8,70 +8,70 @@
       "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
       "author": "",
       "name": "17Track",
-      "additionalSettings": "{\"apkFilterRegEx\":\"17track-beta-rimixyz\",\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false}"
+      "additionalSettings": "{\"apkFilterRegEx\":\"17track-beta-rimixyz\",\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"verifyLatestTag\":false}"
     },
     {
       "id": "7957424d5278",
       "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
       "author": "",
       "name": "Adobe Acrobat",
-      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"adobe-acrobat-beta-rushiranpise\"}"
+      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"adobe-acrobat-beta-rushiranpise\",\"verifyLatestTag\":false}"
     },
     {
       "id": "com.alibaba.aliexpresshd",
       "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
       "author": "",
       "name": "AliExpress",
-      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"aliexpress-beta-hxreborn\"}"
+      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"aliexpress-beta-hxreborn\",\"verifyLatestTag\":false}"
     },
     {
       "id": "com.amazon.mShop.android.shopping",
       "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
       "author": "",
       "name": "Amazon Shopping",
-      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"amazon-shopping-beta-rushiranpise\"}"
+      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"amazon-shopping-beta-rushiranpise\",\"verifyLatestTag\":false}"
     },
     {
       "id": "discord-bettercord-tracking",
       "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
       "author": "",
       "name": "Discord (Bettercord)",
-      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"discord-beta-bettercord\",\"trackOnly\":true}"
+      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"discord-beta-bettercord\",\"trackOnly\":true,\"verifyLatestTag\":false}"
     },
     {
       "id": "com.discord",
       "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
       "author": "",
       "name": "Discord (Venus)",
-      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"discord-beta-venus\"}"
+      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"discord-beta-venus\",\"verifyLatestTag\":false}"
     },
     {
       "id": "com.flightradar24free",
       "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
       "author": "",
       "name": "Flightradar24",
-      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"flightradar24-arm64-v8a-beta-jagjordi\"}"
+      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"flightradar24-arm64-v8a-beta-jagjordi\",\"verifyLatestTag\":false}"
     },
     {
       "id": "96a76958775d",
       "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
       "author": "",
       "name": "FX File Explorer",
-      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"fx-file-explorer-beta-heval99\"}"
+      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"fx-file-explorer-beta-heval99\",\"verifyLatestTag\":false}"
     },
     {
       "id": "eu.hxreborn.gplayadblock",
       "url": "https://github.com/hxreborn/playstore-adblock",
       "author": "",
       "name": "Play Store Adblock (Root)",
-      "additionalSettings": "{\"includePrereleases\":true,\"apkFilterRegEx\":\"full\"}"
+      "additionalSettings": "{\"includePrereleases\":true,\"apkFilterRegEx\":\"full\",\"verifyLatestTag\":false}"
     },
     {
       "id": "com.instagram.android",
       "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
       "author": "",
       "name": "Instagram",
-      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"instagram-arm64-v8a-piko\"}"
+      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"instagram-arm64-v8a-piko\",\"verifyLatestTag\":false}"
     },
     {
       "id": "org.ironfoxoss.ironfox",
@@ -86,105 +86,105 @@
       "url": "https://github.com/KOWX712/KsuWebUIStandalone",
       "author": "",
       "name": "KsuWebUI",
-      "additionalSettings": "{\"fallbackToOlderReleases\":false,\"useLatestAssetDateAsReleaseDate\":true,\"versionDetection\":false,\"includePrereleases\":true}"
+      "additionalSettings": "{\"fallbackToOlderReleases\":false,\"useLatestAssetDateAsReleaseDate\":true,\"versionDetection\":false,\"includePrereleases\":true,\"verifyLatestTag\":false}"
     },
     {
       "id": "com.topjohnwu.magisk",
       "url": "https://github.com/topjohnwu/Magisk",
       "author": "",
       "name": "Magisk",
-      "additionalSettings": "{\"apkFilterRegEx\":\"Magisk\",\"includePrereleases\":true}"
+      "additionalSettings": "{\"apkFilterRegEx\":\"Magisk\",\"includePrereleases\":true,\"verifyLatestTag\":false}"
     },
     {
       "id": "app.revanced.android.gms",
       "url": "https://github.com/MorpheApp/MicroG-RE",
       "author": "",
       "name": "MicroG RE",
-      "additionalSettings": "{\"apkFilterRegEx\":\"microg(?!.*noicon)\",\"includePrereleases\":true,\"autoApkFilterByArch\":true}"
+      "additionalSettings": "{\"apkFilterRegEx\":\"microg(?!.*noicon)\",\"includePrereleases\":true,\"autoApkFilterByArch\":true,\"verifyLatestTag\":false}"
     },
     {
       "id": "7ea8b7683e10",
       "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
       "author": "",
       "name": "Network Analyzer",
-      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"network-analyzer-beta-hxreborn\"}"
+      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"network-analyzer-beta-hxreborn\",\"verifyLatestTag\":false}"
     },
     {
       "id": "dev.imranr.obtainium",
       "url": "https://github.com/ImranR98/Obtainium",
       "author": "",
       "name": "Obtainium",
-      "additionalSettings": "{\"apkFilterRegEx\":\"app-(?:(?:arm64-v8a|armeabi-v7a|x86|x86_64)-)?release\",\"includePrereleases\":true,\"autoApkFilterByArch\":true}"
+      "additionalSettings": "{\"apkFilterRegEx\":\"app-(?:(?:arm64-v8a|armeabi-v7a|x86|x86_64)-)?release\",\"includePrereleases\":true,\"autoApkFilterByArch\":true,\"verifyLatestTag\":false}"
     },
     {
       "id": "43b5bd5f0073",
       "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
       "author": "",
       "name": "Nova Launcher",
-      "additionalSettings": "{\"apkFilterRegEx\":\"nova-launcher-beta-hyzor\",\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false}"
+      "additionalSettings": "{\"apkFilterRegEx\":\"nova-launcher-beta-hyzor\",\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"verifyLatestTag\":false}"
     },
     {
       "id": "b50fa648febf",
       "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
       "author": "",
       "name": "Shazam",
-      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"shazam-arm64-v8a-beta-heval99\"}"
+      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"shazam-arm64-v8a-beta-heval99\",\"verifyLatestTag\":false}"
     },
     {
       "id": "54f9a1e938fa",
       "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
       "author": "",
       "name": "Showly",
-      "additionalSettings": "{\"apkFilterRegEx\":\"showly-beta-hxreborn\",\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false}"
+      "additionalSettings": "{\"apkFilterRegEx\":\"showly-beta-hxreborn\",\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"verifyLatestTag\":false}"
     },
     {
       "id": "2d3a9ec083bd",
       "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
       "author": "",
       "name": "Smart Life",
-      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"smart-life-beta-amfakh\"}"
+      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"smart-life-beta-amfakh\",\"verifyLatestTag\":false}"
     },
     {
       "id": "com.ticktick.task",
       "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
       "author": "",
       "name": "TickTick",
-      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"ticktick-arm64-v8a-beta-badfella\"}"
+      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"ticktick-arm64-v8a-beta-badfella\",\"verifyLatestTag\":false}"
     },
     {
       "id": "8ac76675ce6e",
       "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
       "author": "",
       "name": "Truecaller",
-      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"truecaller-arm64-v8a-beta-heval99\"}"
+      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"truecaller-arm64-v8a-beta-heval99\",\"verifyLatestTag\":false}"
     },
     {
       "id": "com.wmods.wppenhacer.w4b",
       "url": "https://github.com/Waenhancer-Dev/WaEnhancer",
       "author": "",
       "name": "WaEnhancer Business",
-      "additionalSettings": "{\"versionDetection\":false,\"apkFilterRegEx\":\"Business\",\"includePrereleases\":true}"
+      "additionalSettings": "{\"versionDetection\":false,\"apkFilterRegEx\":\"Business\",\"includePrereleases\":true,\"verifyLatestTag\":false}"
     },
     {
       "id": "e5f1838661e6",
       "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
       "author": "",
       "name": "WhatsApp",
-      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"whatsapp-arm64-v8a-beta-mightymich\"}"
+      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"whatsapp-arm64-v8a-beta-mightymich\",\"verifyLatestTag\":false}"
     },
     {
       "id": "ab53ddc9bf73",
       "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
       "author": "",
       "name": "YouTube",
-      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"youtube(?:-(?:arm64-v8a|armeabi-v7a|x86(?:_64)?))?-beta-lavinhoque33\",\"autoApkFilterByArch\":true}"
+      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"youtube(?:-(?:arm64-v8a|armeabi-v7a|x86(?:_64)?))?-beta-lavinhoque33\",\"autoApkFilterByArch\":true,\"verifyLatestTag\":false}"
     },
     {
       "id": "aafa853b3950",
       "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
       "author": "",
       "name": "YouTube Music",
-      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"youtube-music-arm64-v8a-beta-lavinhoque33\"}"
+      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"youtube-music-arm64-v8a-beta-lavinhoque33\",\"verifyLatestTag\":false}"
     }
   ],
   "settings": {
