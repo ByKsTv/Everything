@@ -32,13 +32,6 @@
       "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"amazon-shopping-beta-rushiranpise\"}"
     },
     {
-      "id": "discord-bettercord-tracking",
-      "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
-      "author": "",
-      "name": "Discord (Bettercord)",
-      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"discord-beta-bettercord\",\"trackOnly\":true}"
-    },
-    {
       "id": "com.discord",
       "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
       "author": "",
@@ -193,8 +186,8 @@
     "googleVerificationWarningShown": true,
     "skipBulkUpdateConfirmation": true,
     "verifySigningCertHashes": false,
-    "updateInterval": 1440,
-    "updateIntervalSliderVal": 24.0,
+    "updateInterval": 720,
+    "updateIntervalSliderVal": 12.0,
     "checkOnStart": false,
     "updateHealthArchivedEnabled": false,
     "checkRepoRename": false
