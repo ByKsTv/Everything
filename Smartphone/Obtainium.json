@@ -189,6 +189,11 @@
   ],
   "settings": {
     "skipBulkUpdateConfirmation": true,
-    "verifySigningCertHashes": false
+    "verifySigningCertHashes": false,
+    "updateInterval": 1440,
+    "updateIntervalSliderVal": 24.0,
+    "checkOnStart": false,
+    "updateHealthArchivedEnabled": false,
+    "checkRepoRename": false
   }
 }
