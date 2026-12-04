@@ -188,6 +188,7 @@
     }
   ],
   "settings": {
-    "skipBulkUpdateConfirmation": true
+    "skipBulkUpdateConfirmation": true,
+    "verifySigningCertHashes": false
   }
 }
