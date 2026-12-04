@@ -190,6 +190,7 @@
     "updateIntervalSliderVal": 7.0,
     "checkOnStart": false,
     "updateHealthArchivedEnabled": false,
-    "checkRepoRename": false
+    "checkRepoRename": false,
+    "useBlackTheme": true
   }
 }
