@@ -56,7 +56,7 @@
       "id": "eu.hxreborn.gplayadblock",
       "url": "https://github.com/hxreborn/playstore-adblock",
       "author": "",
-      "name": "Play Store Adblock (Root)",
+      "name": "Play Store Adblock",
       "additionalSettings": "{\"includePrereleases\":true,\"apkFilterRegEx\":\"full\"}"
     },
     {
@@ -178,6 +178,13 @@
       "author": "",
       "name": "YouTube Music",
       "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"youtube-music-arm64-v8a-beta-lavinhoque33\"}"
+    },
+    {
+      "id": "com.intsig.camscanner",
+      "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
+      "author": "",
+      "name": "CamScanner",
+      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"camscanner-beta-heval99\"}"
     }
   ],
   "settings": {

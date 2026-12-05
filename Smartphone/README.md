@@ -99,7 +99,7 @@
 
 > **Automatic updates:** Install or update apps through Obtainium so it can manage them.
 
-> **More apps:** [Morphe downloads](https://morphe-patches.software/#apps:downloads) · [NullStore](https://nullcpy.github.io/nullstore/)
+> **More apps:** [Morphe downloads](https://morphe-patches.software/#apps:downloads) · [FiorenMas](https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root) · [NullStore](https://nullcpy.github.io/nullstore/)
 
 ### IronFox Settings
 
