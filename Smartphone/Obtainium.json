@@ -7,7 +7,7 @@
       "id": "4ea8b0aecfa6",
       "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
       "author": "",
-      "name": "17Track",
+      "name": "17TRACK",
       "additionalSettings": "{\"apkFilterRegEx\":\"17track-beta-rimixyz\",\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false}"
     },
     {
@@ -56,7 +56,7 @@
       "id": "eu.hxreborn.gplayadblock",
       "url": "https://github.com/hxreborn/playstore-adblock",
       "author": "",
-      "name": "Play Store Adblock",
+      "name": "Google Play Store Adblock",
       "additionalSettings": "{\"includePrereleases\":true,\"apkFilterRegEx\":\"full\"}"
     },
     {
@@ -193,8 +193,8 @@
     "googleVerificationWarningShown": true,
     "skipBulkUpdateConfirmation": true,
     "verifySigningCertHashes": false,
-    "updateInterval": 720,
-    "updateIntervalSliderVal": 7.0,
+    "updateInterval": 360,
+    "updateIntervalSliderVal": 6.0,
     "checkOnStart": false,
     "updateHealthArchivedEnabled": false,
     "checkRepoRename": false,
