@@ -185,6 +185,13 @@
       "author": "",
       "name": "CamScanner",
       "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"camscanner-beta-heval99\"}"
+    },
+    {
+      "id": "com.google.android.apps.photos.loki",
+      "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
+      "author": "",
+      "name": "Google Photos",
+      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"gg-photos-arm64-v8a-loki\"}"
     }
   ],
   "settings": {
