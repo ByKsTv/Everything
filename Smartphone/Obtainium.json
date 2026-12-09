@@ -192,6 +192,20 @@
       "author": "",
       "name": "Google Photos",
       "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"gg-photos-arm64-v8a-loki\"}"
+    },
+    {
+      "id": "com.tradingview.tradingviewapp",
+      "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
+      "author": "",
+      "name": "TradingView",
+      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"tradingview-beta-hxreborn\"}"
+    },
+    {
+      "id": "com.tranzmate",
+      "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
+      "author": "",
+      "name": "Moovit",
+      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"moovit-kveld9\"}"
     }
   ],
   "settings": {
