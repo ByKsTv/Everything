@@ -62,6 +62,7 @@ $settings = @(
     @{ Name = 'Settings -> Notifications -> Advanced settings -> Show snooze button -> Off'; Table = 'secure'; Key = 'show_notification_snooze'; Value = '0' }
     @{ Name = 'Settings -> Notifications -> Advanced settings -> Notification reminders -> Off'; Table = 'system'; Key = 'notification_reminder_selectable'; Value = '0' }
     @{ Name = 'Settings -> Notifications -> Advanced settings -> App icon badges -> Off'; Table = 'secure'; Key = 'notification_badging'; Value = '0' }
+    @{ Name = 'Settings -> Display -> Screen timeout -> After 2 minutes of inactivity'; Table = 'system'; Key = 'screen_off_timeout'; Value = '120000' }
     @{ Name = 'Settings -> Display -> Dark mode settings -> Turn on as scheduled -> Off'; Table = 'system'; Key = 'display_night_theme_scheduled'; Value = '0' }
     @{ Name = 'Settings -> Display -> Brightness -> Max'; Table = 'system'; Key = 'screen_brightness'; Value = '255' }
     @{ Name = 'Settings -> Display -> Adaptive brightness -> Off'; Table = 'system'; Key = 'screen_brightness_mode'; Value = '0' }
