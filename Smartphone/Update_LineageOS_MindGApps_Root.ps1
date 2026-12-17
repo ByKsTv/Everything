@@ -65,13 +65,18 @@ function Get-SingleMatchingFile {
         [Parameter(Mandatory = $true)][string]$FileDescription
     )
 
-    $matchingFiles = Get-ChildItem -Path $SearchDirectory -Filter $IncludePattern -File -ErrorAction SilentlyContinue
+    # Always keep pipeline results as an array, including zero or one result.
+    $matchingFiles = @(
+        Get-ChildItem -LiteralPath $SearchDirectory -Filter $IncludePattern -File -ErrorAction Stop
+    )
 
     if ($ExcludePattern) {
-        $matchingFiles = $matchingFiles | Where-Object { $_.Name -notlike $ExcludePattern }
+        $matchingFiles = @(
+            $matchingFiles | Where-Object { $_.Name -notlike $ExcludePattern }
+        )
     }
 
-    if (-not $matchingFiles -or $matchingFiles.Count -eq 0) {
+    if ($matchingFiles.Count -eq 0) {
         Write-StatusLine -StatusMessage "No $FileDescription found in '$SearchDirectory' matching '$IncludePattern'." -StatusColor 'Red'
         exit 1
     }
@@ -247,37 +252,102 @@ function Get-PatchedBootImageFromDevice {
 
     Write-StatusLine -StatusMessage 'Looking for magisk_patched-*.img on device...'
 
-    # Use "ls -t" so the device sorts matches newest-first; this lets us pick the most
-    # recently patched file when the script has been run before and older patched
-    # images are still sitting in Downloads.
-    $deviceListing = & $AdbExecutable shell "ls -t $DeviceDownloadPath/magisk_patched-*.img" 2>$null | Out-String
-    $patchedFilePaths = $deviceListing -split "`r?`n" | Where-Object { $_.Trim() -like '*magisk_patched-*.img' } | ForEach-Object { $_.Trim() }
+    # Match only a single, direct child of the configured Downloads directory.
+    # Magisk-generated names use ASCII letters, digits, underscores, dots and hyphens.
+    $downloadDirectory = $DeviceDownloadPath.TrimEnd('/')
+    if ($downloadDirectory -notmatch '\A/[A-Za-z0-9_./-]+\z' -or $downloadDirectory -eq '/') {
+        throw "Invalid device Downloads directory: '$downloadDirectory'."
+    }
+    $remotePathPattern = '\A' + [regex]::Escape($downloadDirectory) + '/magisk_patched-[A-Za-z0-9._-]+\.img\z'
 
-    if (-not $patchedFilePaths -or $patchedFilePaths.Count -eq 0) {
-        Write-StatusLine -StatusMessage 'No magisk_patched-*.img file found on device. Was patching completed?' -StatusColor 'Red'
+    # -1: one path per line; -t: newest first; -d: do not list directory contents.
+    $deviceListing = & $AdbExecutable shell "ls -1td '$downloadDirectory'/magisk_patched-*.img" 2>&1 | Out-String
+    $listingExitCode = $LASTEXITCODE
+    if ($listingExitCode -ne 0) {
+        Write-StatusLine -StatusMessage "ADB listing failed (exit $listingExitCode). Was patching completed? $($deviceListing.Trim())" -StatusColor 'Red'
+        exit 1
+    }
+
+    # The array wrapper is essential: a lone string indexed with [0] yields '/'.
+    $patchedFilePaths = @(
+        $deviceListing -split '\r?\n' |
+            ForEach-Object { $_.Trim() } |
+            Where-Object { $_ -cmatch $remotePathPattern }
+    )
+
+    if ($patchedFilePaths.Count -eq 0) {
+        Write-StatusLine -StatusMessage 'No valid magisk_patched-*.img file found on device. Was patching completed?' -StatusColor 'Red'
         exit 1
     }
 
     if ($patchedFilePaths.Count -gt 1) {
-        Write-StatusLine -StatusMessage 'Multiple magisk_patched-*.img files found on device (likely from a previous run). Using the most recently modified one:' -StatusColor 'Yellow'
+        Write-StatusLine -StatusMessage 'Multiple magisk_patched-*.img files found on device. Using the most recently modified one:' -StatusColor 'Yellow'
         $patchedFilePaths | ForEach-Object { Write-Host "  - $_" -ForegroundColor DarkGray }
     }
 
+    # Validate the selected value again immediately before using it in ADB commands.
     $devicePatchedFilePath = $patchedFilePaths[0]
-    $patchedFileName = ($devicePatchedFilePath -split '/')[-1]
+    if ($devicePatchedFilePath -isnot [string] -or
+        [string]::IsNullOrWhiteSpace($devicePatchedFilePath) -or
+        $devicePatchedFilePath -cnotmatch $remotePathPattern) {
+        throw "Invalid patched image path: '$devicePatchedFilePath'. Refusing to pull."
+    }
+    $patchedFileName = $devicePatchedFilePath.Substring($downloadDirectory.Length + 1)
     Write-StatusLine -StatusMessage "Using: $patchedFileName" -StatusColor 'Green'
 
-    Write-StatusLine -StatusMessage "Pulling $patchedFileName to $LocalDestinationFolder ..."
-    & $AdbExecutable pull $devicePatchedFilePath $LocalDestinationFolder
-
-    if ($LASTEXITCODE -ne 0) {
-        Write-StatusLine -StatusMessage 'Failed to pull patched boot image from device.' -StatusColor 'Red'
+    # Require a nonempty regular file, not a directory or symbolic link.
+    # Record its byte size so we can check the actual downloaded file.
+    $remoteSizeOutput = & $AdbExecutable shell "test -f '$devicePatchedFilePath' && test ! -L '$devicePatchedFilePath' && test -s '$devicePatchedFilePath' && stat -c %s '$devicePatchedFilePath'" 2>&1 | Out-String
+    $remoteCheckExitCode = $LASTEXITCODE
+    [long]$remoteSize = 0
+    if ($remoteCheckExitCode -ne 0 -or
+        -not [long]::TryParse($remoteSizeOutput.Trim(), [ref]$remoteSize) -or
+        $remoteSize -le 0) {
+        Write-StatusLine -StatusMessage "Remote image validation failed: '$devicePatchedFilePath'. $($remoteSizeOutput.Trim())" -StatusColor 'Red'
         exit 1
     }
 
+    if (-not (Test-Path -LiteralPath $LocalDestinationFolder -PathType Container)) {
+        throw "Invalid local destination folder: '$LocalDestinationFolder'."
+    }
     $localPatchedFilePath = Join-Path $LocalDestinationFolder $patchedFileName
-    Write-StatusLine -StatusMessage "Patched boot image saved: $localPatchedFilePath" -StatusColor 'Green'
+    if (Test-Path -LiteralPath $localPatchedFilePath -PathType Container) {
+        throw "A directory already exists at the intended image path: '$localPatchedFilePath'."
+    }
 
+    # Pull into a fresh staging directory. An old or partial file must never be
+    # mistaken for a successful transfer. Only publish the file after validation.
+    $stagingDirectory = Join-Path $LocalDestinationFolder ('.magisk-pull-' + [guid]::NewGuid().ToString('N'))
+    New-Item -ItemType Directory -Path $stagingDirectory -ErrorAction Stop | Out-Null
+    $stagedFilePath = Join-Path $stagingDirectory $patchedFileName
+
+    try {
+        Write-StatusLine -StatusMessage "Pulling $patchedFileName to $LocalDestinationFolder ..."
+        # Out-Host prevents native stdout from becoming part of this function's return value.
+        & $AdbExecutable pull $devicePatchedFilePath $stagedFilePath | Out-Host
+        $pullExitCode = $LASTEXITCODE
+        if ($pullExitCode -ne 0) {
+            throw "ADB pull failed (exit $pullExitCode)."
+        }
+        if (-not (Test-Path -LiteralPath $stagedFilePath -PathType Leaf)) {
+            throw "ADB did not create the expected image file: '$stagedFilePath'."
+        }
+        $stagedFile = Get-Item -LiteralPath $stagedFilePath -ErrorAction Stop
+        if ($stagedFile.Length -ne $remoteSize) {
+            throw "Image size mismatch: device has $remoteSize bytes, local file has $($stagedFile.Length) bytes."
+        }
+
+        Move-Item -LiteralPath $stagedFilePath -Destination $localPatchedFilePath -Force -ErrorAction Stop
+        $savedFile = Get-Item -LiteralPath $localPatchedFilePath -ErrorAction Stop
+        if ($savedFile -isnot [System.IO.FileInfo] -or $savedFile.Length -ne $remoteSize) {
+            throw "Final image validation failed: '$localPatchedFilePath'."
+        }
+    } finally {
+        # Only clean up this run's uniquely named staging directory.
+        Remove-Item -LiteralPath $stagingDirectory -Recurse -Force -ErrorAction SilentlyContinue
+    }
+
+    Write-StatusLine -StatusMessage "Patched boot image saved: $localPatchedFilePath ($remoteSize bytes)" -StatusColor 'Green'
     return $localPatchedFilePath
 }
 
@@ -447,9 +517,15 @@ function Install-PatchedBootImage {
 
     Write-StepHeader -StepDescription 'Step 12: Flash patched boot image'
 
-    if (-not (Test-Path -Path $PatchedBootImagePath)) {
+    if (-not (Test-Path -LiteralPath $PatchedBootImagePath -PathType Leaf)) {
         Write-StatusLine -StatusMessage "Patched boot image not found at '$PatchedBootImagePath'." -StatusColor 'Red'
         exit 1
+    }
+    $imageFile = Get-Item -LiteralPath $PatchedBootImagePath -ErrorAction Stop
+    if ($imageFile -isnot [System.IO.FileInfo] -or
+        $imageFile.Name -cnotmatch '\Amagisk_patched-[A-Za-z0-9._-]+\.img\z' -or
+        $imageFile.Length -le 0) {
+        throw "Invalid patched boot image: '$PatchedBootImagePath'. Refusing to flash."
     }
 
     Write-StatusLine -StatusMessage "Flashing $(Split-Path $PatchedBootImagePath -Leaf) to boot partition..."
@@ -486,6 +562,13 @@ function Invoke-LineageOsInstall {
     Push-BootImageToDevice -InstallFilesFolder $installFilesFolder
     Invoke-MagiskPatchStep
     $patchedBootImagePath = Get-PatchedBootImageFromDevice -LocalDestinationFolder $installFilesFolder
+    # Refuse to enter the installation workflow if the pull function returned
+    # no path or more than one object (for example, accidental native stdout).
+    if ($patchedBootImagePath -isnot [string] -or
+        [string]::IsNullOrWhiteSpace($patchedBootImagePath) -or
+        -not (Test-Path -LiteralPath $patchedBootImagePath -PathType Leaf)) {
+        throw 'Step 5 did not return exactly one valid local image path. Stopping before sideload.'
+    }
     Wait-ForSideloadMode
     Install-LineageOsZip -InstallFilesFolder $installFilesFolder
     Invoke-EnableAdbSideloadStep
@@ -495,4 +578,9 @@ function Invoke-LineageOsInstall {
     Invoke-RebootToSystem
 }
 
-Invoke-LineageOsInstall
+try {
+    Invoke-LineageOsInstall
+} catch {
+    Write-StatusLine -StatusMessage "Installation stopped: $($_.Exception.Message)" -StatusColor 'Red'
+    exit 1
+}

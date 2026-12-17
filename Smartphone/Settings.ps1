@@ -81,6 +81,7 @@ $settings = @(
     @{ Name = 'Settings -> Location -> Location services -> Wi-Fi scanning -> On'; Table = 'global'; Key = 'wifi_scan_always_enabled'; Value = '1' }
     @{ Name = 'Settings -> Location -> Location services -> Bluetooth scanning -> On'; Table = 'global'; Key = 'ble_scan_always_enabled'; Value = '1' }
     @{ Name = 'Settings -> Developer options -> Disable adb authorization timeout -> On'; Table = 'global'; Key = 'adb_allowed_connection_time'; Value = '0' }
+    @{ Name = 'Settings -> Developer options -> Tethering hardware acceleration -> Off'; Table = 'global'; Key = 'tether_offload_disabled'; Value = '1' }
     @{ Name = 'Settings -> Developer options -> Mobile data always active -> On'; Table = 'global'; Key = 'mobile_data_always_on'; Value = '1' }
     @{ Name = 'Settings -> Developer options -> Network download rate limit -> No limit'; Table = 'global'; Key = 'ingress_rate_limit_bytes_per_second'; Value = '-1' }
     @{ Name = 'Settings -> Developer options -> Window animation scale -> Animation off'; Table = 'global'; Key = 'window_animation_scale'; Value = '0' }

@@ -124,6 +124,13 @@
       "additionalSettings": "{\"apkFilterRegEx\":\"nova-launcher-beta-hyzor\",\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false}"
     },
     {
+      "id": "org.primftpd",
+      "url": "https://github.com/wolpi/prim-ftpd",
+      "author": "",
+      "name": "Primitive FTPd",
+      "additionalSettings": "{}"
+    },
+    {
       "id": "b50fa648febf",
       "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
       "author": "",

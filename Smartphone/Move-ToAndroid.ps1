@@ -280,3 +280,6 @@ if ($Full) {
     Write-Warning 'Insufficient storage. Remaining originals retained.'
 }
 Write-Host "Moved: $Moved. Destination conflicts: $($Conflicts.Count)."
+
+# Scan files
+adb shell content call --uri content://media/ --method scan_volume --arg external_primary

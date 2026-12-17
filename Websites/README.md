@@ -140,6 +140,7 @@
 | Path MTU Discovery Test | [Website](http://pmtud.enslaves.us/)               |       |
 | TCP/IP Analyzer         | [Website](https://www.speedguide.net/analyzer.php) |       |
 | IP Leak                 | [Website](https://ipleak.net/)                     |       |
+| DNS Leak Test           | [Website](https://dnsleaktest.com/)                |       |
 
 ## Shopping
 

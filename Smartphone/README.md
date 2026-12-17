@@ -3,6 +3,7 @@
 - [APKs](#apks)
   - [Android Auto Settings](#android-auto-settings)
   - [Obtainium Settings](#obtainium-settings)
+  - [Gmail Settings](#gmail-settings)
   - [IronFox Settings](#ironfox-settings)
   - [Truecaller Reset](#truecaller-reset)
   - [Truecaller Settings](#truecaller-settings)
@@ -99,6 +100,15 @@
 > **Automatic updates:** Install or update apps through Obtainium so it can manage them.
 
 > **More apps:** [Morphe downloads](https://morphe-patches.software/#apps:downloads) · [FiorenMas](https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root) · [NullStore](https://nullcpy.github.io/nullstore/)
+
+### Gmail Settings
+
+| Location                          | Action                                            |
+| --------------------------------- | ------------------------------------------------- |
+| `Settings -> Email notifications` | `Inbox notifications` -> `Sync messages` -> `All` |
+|                                   | `Label notification` -> `On`                      |
+|                                   | `Notify for every message` -> `On`                |
+| `Settings` -> `Email preferences` | `Auto-fit messages` -> `On`                       |
 
 ### IronFox Settings
 
