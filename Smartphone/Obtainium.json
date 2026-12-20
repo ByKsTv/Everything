@@ -35,8 +35,8 @@
       "id": "com.discord",
       "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
       "author": "",
-      "name": "Discord (Venus)",
-      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"discord-beta-venus\"}"
+      "name": "Discord",
+      "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"discord-beta-bettercord\"}"
     },
     {
       "id": "com.flightradar24free",
