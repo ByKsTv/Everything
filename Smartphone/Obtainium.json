@@ -96,11 +96,11 @@
       "additionalSettings": "{\"apkFilterRegEx\":\"Magisk\",\"includePrereleases\":true}"
     },
     {
-      "id": "app.revanced.android.gms",
+      "id": "app.morphe.android.gms",
       "url": "https://github.com/MorpheApp/MicroG-RE",
       "author": "",
       "name": "MicroG RE",
-      "additionalSettings": "{\"apkFilterRegEx\":\"microg(?!.*noicon)\",\"includePrereleases\":true,\"autoApkFilterByArch\":true}"
+      "additionalSettings": "{\"apkFilterRegEx\":\"-icon-\",\"includePrereleases\":true,\"autoApkFilterByArch\":true}"
     },
     {
       "id": "7ea8b7683e10",

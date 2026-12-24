@@ -160,28 +160,27 @@
 
 ### Truecaller Settings
 
-| Location                                                                  | Action                                                                                           |
-| ------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| `Do not show again` -> `Cancel` -> `Get started`                          |                                                                                                  |
-| `Fill in manually`                                                        | Only first and last name are required                                                            |
-| `Skip` -> `Skip`                                                          |                                                                                                  |
-| `Continue with premium`                                                   |                                                                                                  |
-| `Settings`                                                                | `Enable now` -> `Truecaller` -> `Set as default`                                                 |
-| `Settings` -> `Calls`                                                     | Enable `Hide for phonebook contacts`, `Hide for non-phonebook contacts`                          |
-|                                                                           | Enable `Identify numbers on other apps` -> `GO TO SETTINGS` -> `Truecaller` -> Enable -> `Allow` |
-|                                                                           | Disable `Group calls in call history`, `Show frequently called contacts`                         |
-|                                                                           | Enable `Announce phone calls`                                                                    |
-| `Settings` -> `Messaging`                                                 | `Make Truecaller default SMS app` -> `Truecaller` -> `Set as default`                            |
-|                                                                           | `Manage preferences` -> Disable all                                                              |
-|                                                                           | Disable `Smart notifications`, `Smart reminders`                                                 |
-| `Settings` -> `Privacy Center`                                            | Disable `Availablity`, `Social graph`, `Verified business call logs`, `Ad Campaign Analytics`    |
-|                                                                           | Enable `Search profiles privately`                                                               |
-| `Settings` -> `Privacy Center` -> `Control how ads appear to you`         | Disable `Show me relevant ads`, `Get deals and promotions`                                       |
-| `Homepage` -> Hold `Messages` Tab to make it default when opening the app |                                                                                                  |
-| `Homepage` -> `Messages`                                                  | Dismiss `Enable passcode`, `Introducing urgent messages`                                         |
-| `Homepage` -> `Inbox Cleaner`                                             |                                                                                                  |
-| `Homepage` -> `Passcode lock`                                             |                                                                                                  |
-| After you receive a notification from the app                             | `App info` -> `Notification Categories` -> `Other` -> Disable `Miscellaneous`, `Who viewed me`   |
+| Location                                                          | Action                                                                                           |
+| ----------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| `Do not show again` -> `Cancel` -> `Get started`                  |                                                                                                  |
+| `Fill in manually`                                                | Only first and last name are required                                                            |
+| `Skip` -> `Skip`                                                  |                                                                                                  |
+| `Continue with premium`                                           |                                                                                                  |
+| `Settings`                                                        | `Enable now` -> `Truecaller` -> `Set as default`                                                 |
+| `Settings` -> `Calls`                                             | Enable `Hide for phonebook contacts`, `Hide for non-phonebook contacts`                          |
+|                                                                   | Enable `Identify numbers on other apps` -> `GO TO SETTINGS` -> `Truecaller` -> Enable -> `Allow` |
+|                                                                   | Disable `Group calls in call history`, `Show frequently called contacts`                         |
+|                                                                   | Enable `Announce phone calls`                                                                    |
+| `Settings` -> `Messaging`                                         | `Make Truecaller default SMS app` -> `Truecaller` -> `Set as default`                            |
+|                                                                   | `Manage preferences` -> Disable all                                                              |
+|                                                                   | Disable `Smart notifications`, `Smart reminders`                                                 |
+| `Settings` -> `Privacy Center`                                    | Disable `Availablity`, `Social graph`, `Verified business call logs`, `Ad Campaign Analytics`    |
+|                                                                   | Enable `Search profiles privately`                                                               |
+| `Settings` -> `Privacy Center` -> `Control how ads appear to you` | Disable `Show me relevant ads`, `Get deals and promotions`                                       |
+| `Homepage` -> `Messages`                                          | Dismiss `Enable passcode`, `Introducing urgent messages`                                         |
+| `Homepage` -> `Inbox Cleaner`                                     |                                                                                                  |
+| `Homepage` -> `Passcode lock`                                     |                                                                                                  |
+| After you receive a notification from the app                     | `App info` -> `Notification Categories` -> `Other` -> Disable `Miscellaneous`, `Who viewed me`   |
 
 - Testing `Notification for blocked messages` disabled (default) because I keep getting notification for each spam SMS.
 - Make sure the original phone app is set as the default phone app, not truecaller.
@@ -197,20 +196,22 @@
 
 ### YouTube Music Settings
 
-| Location                                | Action                                                                              |
-| --------------------------------------- | ----------------------------------------------------------------------------------- |
-| Open `YT Music` app                     | `Action needed` -> `Continue` -> `Allow` -> `Sign in` -> `Add account` -> `Sign in` |
-| `Settings` -> `RVX` -> `General`        | `Disable Cairo splash animation` -> On                                              |
-|                                         | `Hide Samples shelf` -> On                                                          |
-|                                         | `Remove viewer discretion dialog` -> On                                             |
-| `Settings` -> `RVX` -> `Account`        | `Hide terms container` -> On                                                        |
-| `Settings` -> `RVX` -> `Action bar`     | `Hide disabled button` -> On                                                        |
-| `Settings` -> `RVX` -> `Navigation bar` | `Hide Samples button` - On                                                          |
-| `Settings` -> `RVX` -> `Video`          | `Prefer original audio stream` -> On                                                |
-| `Settings` -> `RVX` -> `Miscellaneous`  | `Change share sheet` - On                                                           |
-| `Settings` -> `Downloads & storage`     | `Audio quality` -> `High`                                                           |
-|                                         | `Video quality` -> `HD - 720p`                                                      |
-| Close the app                           |                                                                                     |
+| Location                                   | Action                                                                              |
+| ------------------------------------------ | ----------------------------------------------------------------------------------- |
+| Open `YT Music` app                        | `Action needed` -> `Continue` -> `Allow` -> `Sign in` -> `Add account` -> `Sign in` |
+| `Settings` -> `RVX` -> `General`           | `Disable Cairo splash animation` -> On                                              |
+|                                            | `Hide Samples shelf` -> On                                                          |
+|                                            | `Remove viewer discretion dialog` -> On                                             |
+| `Settings` -> `RVX` -> `Account`           | `Hide terms container` -> On                                                        |
+| `Settings` -> `RVX` -> `Action bar`        | `Hide disabled button` -> On                                                        |
+| `Settings` -> `RVX` -> `Player`            | `Disable audio ducking` -> On                                                       |
+| `Settings` -> `RVX` -> `Navigation bar`    | `Hide Samples button` - On                                                          |
+| `Settings` -> `RVX` -> `Video`             | `Prefer original audio stream` -> On                                                |
+| `Settings` -> `RVX` -> `Miscellaneous`     | `Change share sheet` - On                                                           |
+| `Settings` -> `RVX` -> `Settings & backup` | `Patches update notice` -> `Off                                                     |
+| `Settings` -> `Downloads & storage`        | `Audio quality` -> `High`                                                           |
+|                                            | `Video quality` -> `HD - 720p`                                                      |
+| Close the app                              |                                                                                     |
 
 - Playback stops at 1:00? `Settings` -> `RVX` -> `Miscellaneous` -> `Spoof video streams`, find one that works, maybe `visionOS`.
 - After fresh install of YouTube Music don't forget to sort it on Android Auto.
