@@ -92,7 +92,6 @@
 ### Obtainium Settings
 
 1. [Install Obtainium](https://github.com/ImranR98/Obtainium/releases/latest/download/app-release.apk).
-1. In **Settings → Updates**, enable **Skip update/install confirmation dialog**.
 1. Download and Import [Obtainium.json](Obtainium.json)
 1. Select and remove every app you don't want to install.
 1. (Optional) Add [GitHub access token](https://github.com/settings/tokens) on `Settings -> Source-specific`.
