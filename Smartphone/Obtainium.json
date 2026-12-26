@@ -49,7 +49,7 @@
       "id": "nextapp.fx",
       "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
       "author": "",
-      "name": "FX File Explorer",
+      "name": "FX",
       "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"fx-file-explorer-beta-heval99\"}"
     },
     {
@@ -99,8 +99,8 @@
       "id": "app.morphe.android.gms",
       "url": "https://github.com/MorpheApp/MicroG-RE",
       "author": "",
-      "name": "MicroG RE",
-      "additionalSettings": "{\"apkFilterRegEx\":\"-icon-\",\"includePrereleases\":true,\"autoApkFilterByArch\":true}"
+      "name": "Morphe MicroG",
+      "additionalSettings": "{\"apkFilterRegEx\":\"-icon-\",\"includePrereleases\":true}"
     },
     {
       "id": "net.techet.netanalyzerlite.an",
@@ -127,7 +127,7 @@
       "id": "org.primftpd",
       "url": "https://github.com/wolpi/prim-ftpd",
       "author": "",
-      "name": "Primitive FTPd",
+      "name": "primitive ftpd",
       "additionalSettings": "{}"
     },
     {
@@ -169,7 +169,7 @@
       "id": "com.wmods.wppenhacer.w4b",
       "url": "https://github.com/Waenhancer-Dev/WaEnhancer",
       "author": "",
-      "name": "WaEnhancer Business",
+      "name": "Wa Enhancer Business",
       "additionalSettings": "{\"versionDetection\":false,\"apkFilterRegEx\":\"Business\",\"includePrereleases\":true}"
     },
     {
@@ -190,7 +190,7 @@
       "id": "anddea.youtube.music",
       "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
       "author": "",
-      "name": "YouTube Music",
+      "name": "YT Music",
       "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"youtube-music-arm64-v8a-beta-lavinhoque33\"}"
     },
     {
@@ -204,7 +204,7 @@
       "id": "com.google.android.apps.photos.loki",
       "url": "https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root",
       "author": "",
-      "name": "Google Photos",
+      "name": "Photos",
       "additionalSettings": "{\"useLatestAssetDateAsReleaseDate\":true,\"releaseDateAsVersion\":true,\"versionDetection\":false,\"apkFilterRegEx\":\"gg-photos-arm64-v8a-loki\"}"
     },
     {

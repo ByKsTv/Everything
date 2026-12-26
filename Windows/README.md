@@ -5,7 +5,6 @@
 - [Pre Installation](#pre-installation)
 - [Installation](#installation)
 - [Software Selection](#software-selection)
-- [NVCleanstall](#nvcleanstall)
 - [NVIDIA App](#nvidia-app)
 - [Sounds](#sounds)
 - [Printers](#printers)
@@ -87,29 +86,20 @@ Usernames, passwords, videos, photos, files, software, desktop layout, macros, m
 
    ```
 
-### NVCleanstall
-
-1. Disconnect Network Cable (Or disable network adapter) -> Restart to Safe Mode (SHIFT+RESTART) -> `Troubleshoot` -> `Advanced options` -> `Startup Settings` -> `Restart` -> `Safe mode` (4) -> Open Display Driver Uninstaller -> `---Select device type---` -> `GPU` -> `Clean and restart`.
-1. Open NVCleanstall -> Connect Network Cable (Or enable network adapter) -> `Refresh` -> `Manually select a driver version` -> `Studio` -> `Next` -> `All` -> `Next` -> `Yes` -> `Use Previous Settings` -> `Next` -> `Install` -> Restart.
-
 ### NVIDIA App
 
-1. PowerShell (Admin):
-
-   ```powershell
-   Invoke-Expression (New-Object Net.WebClient).DownloadString('https://raw.githubusercontent.com/ByKsTv/Everything/main/Windows/Software/nvidiaProfileInspector/Download.ps1')
-
-   ```
-
-| Location                        | Action                                                     |
-| ------------------------------- | ---------------------------------------------------------- |
-| `System` -> `Color` -> `NVIDIA` | `Output color format`-> `YCbCr444` (TV) / `RGB` (Gaming)   |
-|                                 | `Output dynamic range` -> `Limited` (TV) / `Full` (Gaming) |
-|                                 | `Output color depth` -> `12bpc`                            |
-|                                 | `Content Type` -> `Full-screen videos`                     |
-| `Settings` -> `Notifications`   | `Driver updates` -> Off                                    |
-|                                 | `Available rewards` -> Off                                 |
-| `Settings` -> `About`           | `Configuration, performance, and usage data` -> Off        |
+Graphics -> Global Settings -> Power Managment Mode -> Prefer maximum performance
+System -> Displays -> Color -> Output Color Settings -> NVIDIA
+System -> Displays -> Color -> Output Color Format -> YCbCr444 (TV) / RGB (Gaming)
+System -> Displays -> Color -> Output dynamic range -> Limited (TV) / Full (Gaming)
+System -> Displays -> Color -> Output color depth -> 12bpc
+Settings -> Drivers -> Automatically download drivers and let me choose when to install -> On
+Settings -> Games and Apps -> Automatically optimize newly added games and apps -> Off
+Settings -> AI Agents and App Connections -> Allow Agents to control NVIDIA App -> Off
+Settings -> Desktop Context Menu -> NVIDIA App -> Off
+Settings -> Notifications -> Available rewards -> Off
+Settings -> About -> Privacy -> Configurations, performance, and usage data -> Off
+(Optional) System -> Performance -> Automatic Tuning -> On -> Power Maximum (%) -> 120
 
 ### Sounds
 
